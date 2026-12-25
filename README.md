@@ -11,7 +11,7 @@ A booking web app for train, bus and louage travel.
 - Admin and staff dashboards
 
 ## Tech stack
-React, TypeScript, Node.js, Express, PostgreSQL
+React, TanStack Start, TypeScript, Node.js, Express, PostgreSQL
 
 ## Project structure
 - `backend/`: API server.
