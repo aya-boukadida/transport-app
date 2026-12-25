@@ -1,0 +1,96 @@
+{
+  "landing.fromPrice": [
+    "price"
+  ],
+  "driver.newOnTrips": [
+    "count"
+  ],
+  "driver.bookings": [
+    "count"
+  ],
+  "driver.newBadge": [
+    "count"
+  ],
+  "driver.newBadgeLong": [
+    "count"
+  ],
+  "driver.boardedCount": [
+    "boarded",
+    "total"
+  ],
+  "driver.seatNumber": [
+    "seat"
+  ],
+  "driver.call": [
+    "name"
+  ],
+  "driver.newPassenger": [
+    "seat",
+    "from",
+    "to"
+  ],
+  "driver.share.capacity": [
+    "count"
+  ],
+  "driver.share.since": [
+    "time"
+  ],
+  "driver.scan.forTrip": [
+    "from",
+    "to",
+    "time"
+  ],
+  "passenger.results": [
+    "count"
+  ],
+  "passenger.price": [
+    "price"
+  ],
+  "passenger.seatFree": [
+    "n"
+  ],
+  "passenger.seatTaken": [
+    "n"
+  ],
+  "passenger.pay": [
+    "price"
+  ],
+  "passenger.seat": [
+    "n"
+  ],
+  "louages.updated": [
+    "seconds"
+  ],
+  "louages.lastSeen": [
+    "minutes"
+  ],
+  "louages.available": [
+    "count"
+  ],
+  "louages.markerLabel": [
+    "plate",
+    "seats"
+  ],
+  "admin.vehicles.seatsCount": [
+    "n"
+  ],
+  "admin.schedules.seatsLeft": [
+    "n"
+  ],
+  "seats.many": [
+    "count"
+  ],
+  "seats.few": [
+    "count"
+  ],
+  "admin.lines.distanceKm": [
+    "km"
+  ],
+  "driver.share.vehicleOption": [
+    "id",
+    "ligne"
+  ],
+  "driver.scan.scannedAt": [
+    "time"
+  ]
+}
